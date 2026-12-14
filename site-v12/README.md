@@ -6,12 +6,13 @@ Borrador estático para revisar estructura y estilo antes de publicarlo. Está c
 
 - `index.html`: contenido y estructura.
 - `styles.css`: diseño adaptable a móvil y escritorio.
-- `main.js`: menú móvil y año automático del pie.
+- `main.js`: menú móvil, cierre del aviso de WhatsApp y año automático del pie.
+- Botón flotante de WhatsApp con enlace oficial `wa.me`; abre la aplicación o WhatsApp Web. No guarda ni envía mensajes desde la web.
 - Las zonas de fotografía son marcadores CSS; no necesitan imágenes para mostrar la maqueta.
 
 ## Revisión antes de producción
 
-La imagen de referencia orienta el diseño, pero confirma con CEP qué servicios estarán disponibles antes de publicar: talleres, eventos privados, merchandising y pedidos en Square. Verifica también carta, horarios, dirección, teléfono, redes, textos, enlaces y datos SEO. Los enlaces a Square, Instagram y los datos de contacto reutilizan los que ya figuran en la versión publicada V11.2; confírmalos antes de producción.
+La imagen de referencia orienta el diseño, pero confirma con CEP qué servicios estarán disponibles antes de publicar: talleres, eventos privados, merchandising y pedidos en Square. Verifica también carta, horarios, dirección, teléfono, redes, textos, enlaces y datos SEO. Los enlaces a Square, Instagram y los datos de contacto reutilizan los que ya figuran en la versión publicada V11.2; confírmalos antes de producción. Confirma también que el número publicado tiene WhatsApp activo y es el número de atención elegido.
 
 ## Subida más adelante a Site.es
 
