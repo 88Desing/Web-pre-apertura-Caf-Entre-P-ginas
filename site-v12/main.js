@@ -31,6 +31,15 @@
     });
   }
 
+
+  const whatsappPrompt = document.querySelector("#whatsapp-prompt");
+  const whatsappClose = document.querySelector(".whatsapp-close");
+  if (whatsappPrompt && whatsappClose) {
+    whatsappClose.addEventListener("click", () => {
+      whatsappPrompt.hidden = true;
+    });
+  }
+
   const year = document.querySelector("#current-year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
